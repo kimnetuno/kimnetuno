@@ -43,7 +43,7 @@ Nasceu de um problema real da minha rotina de trabalho.
 
 - **Tecnologias:** Next.js, TypeScript, Tailwind CSS, API do Groq
 
-### 🧭 Expedição Ares — imersão PixaFlow
+### 🧭 [Expedição Ares](https://github.com/kimnetuno/Expedicao-Ares) — imersão PixaFlow
 Página web que monitora uma estação espacial em Marte. Durante a imersão
 de desenvolvimento frontend da PixaFlow, entreguei telas do dashboard
 **Expedição Ares** trabalhando em equipe, com mentoria técnica e fluxo de
